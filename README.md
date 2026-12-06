@@ -1,0 +1,305 @@
+# مكتبة pymemoryeditor للغة APL
+
+مكتبة PyMemoryEditor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `PyMemoryEditor`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل pymemoryeditor
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد PyMemoryEditor
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `PyMemoryEditor`، فلازم تكون متسطبة:
+
+```
+pip install PyMemoryEditor
+```
+
+## الكلمات اللي بتضيفها
+
+**275 عنصراً عربياً** (الدوال: 208، الثوابت: 67).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `بي_ميموري_يديتور_اب_ابليكاتيون_ابلي_ثيم` | `PyMemoryEditor.app.application.apply_theme` | دالة |
+| `بي_ميموري_يديتور_اب_ابليكاتيون_ثيم` | `PyMemoryEditor.app.application.Theme` | دالة |
+| `بي_ميموري_يديتور_اب_ابليكاتيون_مين` | `PyMemoryEditor.app.application.main` | دالة |
+| `بي_ميموري_يديتور_اب_ابليكاتيون_مين_كلي` | `PyMemoryEditor.app.application.main_cli` | دالة |
+| `بي_ميموري_يديتور_اب_سكان_أنواع_التالي_سكان_نوع` | `PyMemoryEditor.app.scan_types.NextScanType` | دالة |
+| `بي_ميموري_يديتور_اب_سكان_أنواع_هل_التالي_سكان_نوع` | `PyMemoryEditor.app.scan_types.is_next_scan_type` | دالة |
+| `بي_ميموري_يديتور_اب_قيمة_أنواع_بارس_قيمة` | `PyMemoryEditor.app.value_types.parse_value` | دالة |
+| `بي_ميموري_يديتور_اب_قيمة_أنواع_بارس_قيمة_فور_اكتب` | `PyMemoryEditor.app.value_types.parse_value_for_write` | دالة |
+| `بي_ميموري_يديتور_اب_قيمة_أنواع_جد_سبيك` | `PyMemoryEditor.app.value_types.find_spec` | دالة |
+| `بي_ميموري_يديتور_اب_قيمة_أنواع_قيمة_نوع_سبيك` | `PyMemoryEditor.app.value_types.ValueTypeSpec` | دالة |
+| `بي_ميموري_يديتور_اب_قيمة_أنواع_يملك_ريدابل_ويدث` | `PyMemoryEditor.app.value_types.has_readable_width` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_أول_مودول_باسيس` | `PyMemoryEditor.process.pointer_scan.first_module_bases` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_ادريس_رانجيس` | `PyMemoryEditor.process.pointer_scan.AddressRanges` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بويلد_بوينتير_طبّق` | `PyMemoryEditor.process.pointer_scan.build_pointer_map` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بوينتير_مسار` | `PyMemoryEditor.process.pointer_scan.PointerPath` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بوينتير_مسار_إلى_بوينتير` | `PyMemoryEditor.process.pointer_scan.PointerPath.to_pointer` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بوينتير_مسار_إلى_قاموس` | `PyMemoryEditor.process.pointer_scan.PointerPath.to_dict` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بوينتير_مسار_ريباس` | `PyMemoryEditor.process.pointer_scan.PointerPath.rebase` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بوينتير_مسار_ريسولف` | `PyMemoryEditor.process.pointer_scan.PointerPath.resolve` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بوينتير_مسار_ريسيب` | `PyMemoryEditor.process.pointer_scan.PointerPath.recipe` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_بوينتير_مسار_فروم_قاموس` | `PyMemoryEditor.process.pointer_scan.PointerPath.from_dict` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_جد_بوينتير_باثس` | `PyMemoryEditor.process.pointer_scan.find_pointer_paths` | دالة |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_ينتيرسيكت_بوينتير_باثس` | `PyMemoryEditor.process.pointer_scan.intersect_pointer_paths` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ثريد_معلومات_ثريد_معلومات` | `PyMemoryEditor.process.thread_info.ThreadInfo` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_افتراضي_ادريس_صفّي` | `PyMemoryEditor.process.region.default_address_filter` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_افتراضي_سكان_صفّي` | `PyMemoryEditor.process.region.default_scan_filter` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_ريجيون_مسار` | `PyMemoryEditor.process.region.region_path` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_ماك_ريجيون` | `PyMemoryEditor.process.region.make_region` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_ميموري_ريجيون` | `PyMemoryEditor.process.region.MemoryRegion` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_ميموري_ريجيون_سنابشوت` | `PyMemoryEditor.process.region.MemoryRegionSnapshot` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_هل_ريجيون_ريدابل` | `PyMemoryEditor.process.region.is_region_readable` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_هل_ريجيون_شاريد` | `PyMemoryEditor.process.region.is_region_shared` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_هل_ريجيون_وريتابل` | `PyMemoryEditor.process.region.is_region_writable` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_هل_ريجيون_يكسيكوتابل` | `PyMemoryEditor.process.region.is_region_executable` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريموت_بوينتير_ريموت_بوينتير` | `PyMemoryEditor.process.remote_pointer.RemotePointer` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريموت_بوينتير_ريموت_بوينتير_اقرأ` | `PyMemoryEditor.process.remote_pointer.RemotePointer.read` | دالة |
+| `بي_ميموري_يديتور_بروسيس_ريموت_بوينتير_ريموت_بوينتير_اكتب` | `PyMemoryEditor.process.remote_pointer.RemotePointer.write` | دالة |
+| `بي_ميموري_يديتور_بروسيس_سكانينج_تكرار_باتيرن_ريسولتس` | `PyMemoryEditor.process.scanning.iter_pattern_results` | دالة |
+| `بي_ميموري_يديتور_بروسيس_سكانينج_تكرار_سيرتش_ريسولتس` | `PyMemoryEditor.process.scanning.iter_search_results` | دالة |
+| `بي_ميموري_يديتور_بروسيس_سكانينج_تكرار_قيم_فور_ادريسيس` | `PyMemoryEditor.process.scanning.iter_values_for_addresses` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس` | `PyMemoryEditor.process.abstract.AbstractProcess` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_أغلق` | `PyMemoryEditor.process.abstract.AbstractProcess.close` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_بايتات` | `PyMemoryEditor.process.abstract.AbstractProcess.read_bytes` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_بروسيس_ميموري` | `PyMemoryEditor.process.abstract.AbstractProcess.read_process_memory` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_بروسيس_ميموري_ينتو` | `PyMemoryEditor.process.abstract.AbstractProcess.read_process_memory_into` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_حرف` | `PyMemoryEditor.process.abstract.AbstractProcess.read_char` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_داوبل` | `PyMemoryEditor.process.abstract.AbstractProcess.read_double` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_شورت` | `PyMemoryEditor.process.abstract.AbstractProcess.read_short` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_صحيح` | `PyMemoryEditor.process.abstract.AbstractProcess.read_int` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_عشري` | `PyMemoryEditor.process.abstract.AbstractProcess.read_float` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_لونج` | `PyMemoryEditor.process.abstract.AbstractProcess.read_long` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_لونجلونج` | `PyMemoryEditor.process.abstract.AbstractProcess.read_longlong` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_منطقي` | `PyMemoryEditor.process.abstract.AbstractProcess.read_bool` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_نص` | `PyMemoryEditor.process.abstract.AbstractProcess.read_string` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_وتشار` | `PyMemoryEditor.process.abstract.AbstractProcess.read_uchar` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_وشورت` | `PyMemoryEditor.process.abstract.AbstractProcess.read_ushort` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_ولونج` | `PyMemoryEditor.process.abstract.AbstractProcess.read_ulong` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_ولونجلونج` | `PyMemoryEditor.process.abstract.AbstractProcess.read_ulonglong` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اقرأ_وينت` | `PyMemoryEditor.process.abstract.AbstractProcess.read_uint` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_بايتات` | `PyMemoryEditor.process.abstract.AbstractProcess.write_bytes` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_بروسيس_ميموري` | `PyMemoryEditor.process.abstract.AbstractProcess.write_process_memory` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_حرف` | `PyMemoryEditor.process.abstract.AbstractProcess.write_char` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_داوبل` | `PyMemoryEditor.process.abstract.AbstractProcess.write_double` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_شورت` | `PyMemoryEditor.process.abstract.AbstractProcess.write_short` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_صحيح` | `PyMemoryEditor.process.abstract.AbstractProcess.write_int` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_عشري` | `PyMemoryEditor.process.abstract.AbstractProcess.write_float` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_لونج` | `PyMemoryEditor.process.abstract.AbstractProcess.write_long` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_لونجلونج` | `PyMemoryEditor.process.abstract.AbstractProcess.write_longlong` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_منطقي` | `PyMemoryEditor.process.abstract.AbstractProcess.write_bool` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_نص` | `PyMemoryEditor.process.abstract.AbstractProcess.write_string` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_وتشار` | `PyMemoryEditor.process.abstract.AbstractProcess.write_uchar` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_وشورت` | `PyMemoryEditor.process.abstract.AbstractProcess.write_ushort` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_ولونج` | `PyMemoryEditor.process.abstract.AbstractProcess.write_ulong` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_ولونجلونج` | `PyMemoryEditor.process.abstract.AbstractProcess.write_ulonglong` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_اكتب_وينت` | `PyMemoryEditor.process.abstract.AbstractProcess.write_uint` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_الوكات_ميموري` | `PyMemoryEditor.process.abstract.AbstractProcess.allocate_memory` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_جلب_بوينتير` | `PyMemoryEditor.process.abstract.AbstractProcess.get_pointer` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_جلب_ثريدس` | `PyMemoryEditor.process.abstract.AbstractProcess.get_threads` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_جلب_مودوليس` | `PyMemoryEditor.process.abstract.AbstractProcess.get_modules` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_جلب_ميموري_ريجيونس` | `PyMemoryEditor.process.abstract.AbstractProcess.get_memory_regions` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_حمّل_بوينتير_باثس` | `PyMemoryEditor.process.abstract.AbstractProcess.load_pointer_paths` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_ريسكان_بوينتير_باثس` | `PyMemoryEditor.process.abstract.AbstractProcess.rescan_pointer_paths` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_ريسولف_بوينتير_سلسلة` | `PyMemoryEditor.process.abstract.AbstractProcess.resolve_pointer_chain` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_ساف_بوينتير_باثس` | `PyMemoryEditor.process.abstract.AbstractProcess.save_pointer_paths` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_سكان_بوينتير_باثس` | `PyMemoryEditor.process.abstract.AbstractProcess.scan_pointer_paths` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_سنابشوت_ميموري_ريجيونس` | `PyMemoryEditor.process.abstract.AbstractProcess.snapshot_memory_regions` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_سيرتش_حسب_ادريسيس` | `PyMemoryEditor.process.abstract.AbstractProcess.search_by_addresses` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_سيرتش_حسب_باتيرن` | `PyMemoryEditor.process.abstract.AbstractProcess.search_by_pattern` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_سيرتش_حسب_قيمة` | `PyMemoryEditor.process.abstract.AbstractProcess.search_by_value` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_سيرتش_حسب_قيمة_بيتوين` | `PyMemoryEditor.process.abstract.AbstractProcess.search_by_value_between` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_فري_ميموري` | `PyMemoryEditor.process.abstract.AbstractProcess.free_memory` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مجرد_مجرد_بروسيس_كومبار_بوينتير_سكانس` | `PyMemoryEditor.process.abstract.AbstractProcess.compare_pointer_scans` | دالة |
+| `بي_ميموري_يديتور_بروسيس_معلومات_بروسيس_معلومات` | `PyMemoryEditor.process.info.ProcessInfo` | دالة |
+| `بي_ميموري_يديتور_بروسيس_معلومات_بروسيس_معلومات_ضبط_اسم` | `PyMemoryEditor.process.info.ProcessInfo.set_name` | دالة |
+| `بي_ميموري_يديتور_بروسيس_مودول_معلومات_مودول_معلومات` | `PyMemoryEditor.process.module_info.ModuleInfo` | دالة |
+| `بي_ميموري_يديتور_بروسيس_وتيل_بيد_يكسيستس` | `PyMemoryEditor.process.util.pid_exists` | دالة |
+| `بي_ميموري_يديتور_بروسيس_وتيل_تكرار_بروسيسيس` | `PyMemoryEditor.process.util.iter_processes` | دالة |
+| `بي_ميموري_يديتور_بروسيس_وتيل_جلب_بروسيس_يد_حسب_اسم` | `PyMemoryEditor.process.util.get_process_id_by_name` | دالة |
+| `بي_ميموري_يديتور_بروسيس_وتيل_جلب_بروسيس_يدس_حسب_اسم` | `PyMemoryEditor.process.util.get_process_ids_by_name` | دالة |
+| `بي_ميموري_يديتور_بروسيس_يرورس_امبيجواوس_بروسيس_اسم_خطأ` | `PyMemoryEditor.process.errors.AmbiguousProcessNameError` | دالة |
+| `بي_ميموري_يديتور_بروسيس_يرورس_بروسيس_ID_نوت_يكسيستس_خطأ` | `PyMemoryEditor.process.errors.ProcessIDNotExistsError` | دالة |
+| `بي_ميموري_يديتور_بروسيس_يرورس_بروسيس_نوت_فاوند_خطأ` | `PyMemoryEditor.process.errors.ProcessNotFoundError` | دالة |
+| `بي_ميموري_يديتور_بروسيس_يرورس_بي_ميموري_يديتور_خطأ` | `PyMemoryEditor.process.errors.PyMemoryEditorError` | دالة |
+| `بي_ميموري_يديتور_بروسيس_يرورس_بيتنيس_ديتيكتيون_خطأ` | `PyMemoryEditor.process.errors.BitnessDetectionError` | دالة |
+| `بي_ميموري_يديتور_بروسيس_يرورس_كلوسيد_بروسيس` | `PyMemoryEditor.process.errors.ClosedProcess` | دالة |
+| `بي_ميموري_يديتور_ماكوس_أنواع_تاسك_ديلد_معلومات_بيانات_ت` | `PyMemoryEditor.macos.types.task_dyld_info_data_t` | دالة |
+| `بي_ميموري_يديتور_ماكوس_أنواع_ثريد_يدينتيفير_معلومات_بيانات_ت` | `PyMemoryEditor.macos.types.thread_identifier_info_data_t` | دالة |
+| `بي_ميموري_يديتور_ماكوس_أنواع_فم_ريجيون_باسيك_معلومات_64` | `PyMemoryEditor.macos.types.vm_region_basic_info_64` | دالة |
+| `بي_ميموري_يديتور_ماكوس_أنواع_فم_ريجيون_يكستينديد_معلومات` | `PyMemoryEditor.macos.types.vm_region_extended_info` | دالة |
+| `بي_ميموري_يديتور_ماكوس_أنواع_ميموري_BASIC_ينفورماتيون` | `PyMemoryEditor.macos.types.MEMORY_BASIC_INFORMATION` | دالة |
+| `بي_ميموري_يديتور_مكب_إعداد_بارس_ارجس` | `PyMemoryEditor.mcp.config.parse_args` | دالة |
+| `بي_ميموري_يديتور_مكب_إعداد_بويلد_بارسير` | `PyMemoryEditor.mcp.config.build_parser` | دالة |
+| `بي_ميموري_يديتور_مكب_إعداد_سيرفير_إعداد` | `PyMemoryEditor.mcp.config.ServerConfig` | دالة |
+| `بي_ميموري_يديتور_مكب_إعداد_سيرفير_إعداد_بوليسي` | `PyMemoryEditor.mcp.config.ServerConfig.policy` | دالة |
+| `بي_ميموري_يديتور_مكب_بروسينفو_انسيستور_بيدس` | `PyMemoryEditor.mcp.procinfo.ancestor_pids` | دالة |
+| `بي_ميموري_يديتور_مكب_بروسينفو_بارينت_بيد` | `PyMemoryEditor.mcp.procinfo.parent_pid` | دالة |
+| `بي_ميموري_يديتور_مكب_بروسينفو_بدء_يدينتيتي` | `PyMemoryEditor.mcp.procinfo.start_identity` | دالة |
+| `بي_ميموري_يديتور_مكب_بروسينفو_بروسيس_يدينتيتي` | `PyMemoryEditor.mcp.procinfo.process_identity` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_اكسيس_ديسيسيون` | `PyMemoryEditor.mcp.policy.AccessDecision` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_بروسيس_بوليسي` | `PyMemoryEditor.mcp.policy.ProcessPolicy` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_بروسيس_بوليسي_تشيك` | `PyMemoryEditor.mcp.policy.ProcessPolicy.check` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_بروسيس_بوليسي_جرانت` | `PyMemoryEditor.mcp.policy.ProcessPolicy.grant` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_بروسيس_بوليسي_ديسكريب` | `PyMemoryEditor.mcp.policy.ProcessPolicy.describe` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_بروسيس_بوليسي_صفّي` | `PyMemoryEditor.mcp.policy.ProcessPolicy.filter` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_بروسيس_بوليسي_هل_سينسيتيف` | `PyMemoryEditor.mcp.policy.ProcessPolicy.is_sensitive` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_بروسيس_بوليسي_يدينتيفي` | `PyMemoryEditor.mcp.policy.ProcessPolicy.identify` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_سيستيم_بروسيس_ناميس` | `PyMemoryEditor.mcp.policy.system_process_names` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_سينسيتيف_بروسيس_ناميس` | `PyMemoryEditor.mcp.policy.sensitive_process_names` | دالة |
+| `بي_ميموري_يديتور_مكب_بوليسي_هل_شاريد_رونتيم` | `PyMemoryEditor.mcp.policy.is_shared_runtime` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_امبيجواوس_اسم_نتيجة` | `PyMemoryEditor.mcp.toolset.ambiguous_name_result` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_ادريس` | `PyMemoryEditor.mcp.toolset.parse_address` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_باج_ارجس` | `PyMemoryEditor.mcp.toolset.parse_page_args` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_بوفلينجث` | `PyMemoryEditor.mcp.toolset.parse_bufflength` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_سكان_باوندس` | `PyMemoryEditor.mcp.toolset.parse_scan_bounds` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_سكان_نوع` | `PyMemoryEditor.mcp.toolset.parse_scan_type` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_صحيح_ارج` | `PyMemoryEditor.mcp.toolset.parse_int_arg` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_قيمة` | `PyMemoryEditor.mcp.toolset.parse_value` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_قيمة_نوع` | `PyMemoryEditor.mcp.toolset.parse_value_type` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_بارس_وفسيت` | `PyMemoryEditor.mcp.toolset.parse_offset` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_تول_خطأ` | `PyMemoryEditor.mcp.toolset.ToolError` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_فورمات_ادريس` | `PyMemoryEditor.mcp.toolset.format_address` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_فورمات_قيمة` | `PyMemoryEditor.mcp.toolset.format_value` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_فورمات_وفسيت` | `PyMemoryEditor.mcp.toolset.format_offset` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_كانونيكال_قيمة_نوع` | `PyMemoryEditor.mcp.toolset.canonical_value_type` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت` | `PyMemoryEditor.mcp.toolset.MemoryToolset` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_أغلق_بروسيس` | `PyMemoryEditor.mcp.toolset.MemoryToolset.close_process` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_اتاتش` | `PyMemoryEditor.mcp.toolset.MemoryToolset.attach` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_افتح_بروسيس` | `PyMemoryEditor.mcp.toolset.MemoryToolset.open_process` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_اقرأ_قيمة` | `PyMemoryEditor.mcp.toolset.MemoryToolset.read_value` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_اكتب_قيمة` | `PyMemoryEditor.mcp.toolset.MemoryToolset.write_value` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_بروسيس_معلومات` | `PyMemoryEditor.mcp.toolset.MemoryToolset.process_info` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_بريفيو_اكتب` | `PyMemoryEditor.mcp.toolset.MemoryToolset.preview_write` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_جد_بوينتير_باثس` | `PyMemoryEditor.mcp.toolset.MemoryToolset.find_pointer_paths` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_ريسولف_بوينتير_سلسلة` | `PyMemoryEditor.mcp.toolset.MemoryToolset.resolve_pointer_chain` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_ريسولف_تارجيت` | `PyMemoryEditor.mcp.toolset.MemoryToolset.resolve_target` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_ريفين_سكان` | `PyMemoryEditor.mcp.toolset.MemoryToolset.refine_scan` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_سكان_باتيرن` | `PyMemoryEditor.mcp.toolset.MemoryToolset.scan_pattern` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_سكان_قيمة` | `PyMemoryEditor.mcp.toolset.MemoryToolset.scan_value` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_سيرفير_معلومات` | `PyMemoryEditor.mcp.toolset.MemoryToolset.server_info` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_قائمة_بروسيسيس` | `PyMemoryEditor.mcp.toolset.MemoryToolset.list_processes` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_قائمة_سكان_ريسولتس` | `PyMemoryEditor.mcp.toolset.MemoryToolset.list_scan_results` | دالة |
+| `بي_ميموري_يديتور_مكب_تولسيت_ميموري_تولسيت_قائمة_ميموري_ريجيونس` | `PyMemoryEditor.mcp.toolset.MemoryToolset.list_memory_regions` | دالة |
+| `بي_ميموري_يديتور_مكب_سيرفير_بويلد_سيرفير` | `PyMemoryEditor.mcp.server.build_server` | دالة |
+| `بي_ميموري_يديتور_مكب_سيرفير_مين` | `PyMemoryEditor.mcp.server.main` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_باتش_ريجيونس` | `PyMemoryEditor.mcp.session.batch_regions` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_ريجيون_إلى_قاموس` | `PyMemoryEditor.mcp.session.region_to_dict` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سكان_نتيجة` | `PyMemoryEditor.mcp.session.ScanResult` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون` | `PyMemoryEditor.mcp.session.Session` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_أضف_سكان` | `PyMemoryEditor.mcp.session.Session.add_scan` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_جلب_سكان` | `PyMemoryEditor.mcp.session.Session.get_scan` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_خطأ` | `PyMemoryEditor.mcp.session.SessionError` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور` | `PyMemoryEditor.mcp.session.SessionStore` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور_أغلق` | `PyMemoryEditor.mcp.session.SessionStore.close` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور_أغلق_كل` | `PyMemoryEditor.mcp.session.SessionStore.close_all` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور_افتح` | `PyMemoryEditor.mcp.session.SessionStore.open` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور_جد_سكان` | `PyMemoryEditor.mcp.session.SessionStore.find_scan` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور_جديد_سكان` | `PyMemoryEditor.mcp.session.SessionStore.new_scan` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور_جلب` | `PyMemoryEditor.mcp.session.SessionStore.get` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_ستور_كاباسيتي_ريفوسال` | `PyMemoryEditor.mcp.session.SessionStore.capacity_refusal` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_سنابشوت_ريجيونس` | `PyMemoryEditor.mcp.session.Session.snapshot_regions` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_قفل` | `PyMemoryEditor.mcp.session.SessionLock` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_قفل_اكوير` | `PyMemoryEditor.mcp.session.SessionLock.acquire` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_قفل_بيند` | `PyMemoryEditor.mcp.session.SessionLock.bind` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_سيسيون_قفل_ريليس` | `PyMemoryEditor.mcp.session.SessionLock.release` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_قسّم_ريجيونس` | `PyMemoryEditor.mcp.session.split_regions` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_لوكس_اليف` | `PyMemoryEditor.mcp.session.looks_alive` | دالة |
+| `بي_ميموري_يديتور_مكب_سيسيون_هوست_بلاتفورم` | `PyMemoryEditor.mcp.session.host_platform` | دالة |
+| `بي_ميموري_يديتور_وتيل_باتيرن_توكينيز_باتيرن` | `PyMemoryEditor.util.pattern.tokenize_pattern` | دالة |
+| `بي_ميموري_يديتور_وتيل_باتيرن_كومبيل_باتيرن` | `PyMemoryEditor.util.pattern.compile_pattern` | دالة |
+| `بي_ميموري_يديتور_وتيل_باتيرن_هل_ثابت_ويدث` | `PyMemoryEditor.util.pattern.is_fixed_width` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_بريبار_سيرتش_تارجيت` | `PyMemoryEditor.util.scan.prepare_search_target` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_تكرار_ريجيون_تشونكس` | `PyMemoryEditor.util.scan.iter_region_chunks` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_ديكود_سكان_تارجيت` | `PyMemoryEditor.util.scan.decode_scan_target` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_سكان_ميموري` | `PyMemoryEditor.util.scan.scan_memory` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_سكان_ميموري_فور_يكساكت_قيمة` | `PyMemoryEditor.util.scan.scan_memory_for_exact_value` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_ماك_محمول` | `PyMemoryEditor.util.scan.make_predicate` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_نومبي_سكان_وفسيتس` | `PyMemoryEditor.util.scan_numpy.scan_offsets` | دالة |
+| `بي_ميموري_يديتور_وتيل_سكان_نومبي_نومبي_دتيب` | `PyMemoryEditor.util.scan_numpy.numpy_dtype` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_اس_وريتابل_ك_بوفير` | `PyMemoryEditor.util.convert.as_writable_c_buffer` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_بريبار_اكتب` | `PyMemoryEditor.util.convert.prepare_write` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_جلب_ك_نوع_من` | `PyMemoryEditor.util.convert.get_c_type_of` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_ريسولف_بوفلينجث` | `PyMemoryEditor.util.convert.resolve_bufflength` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_ريسولف_بوفلينجث_فور_قيمة` | `PyMemoryEditor.util.convert.resolve_bufflength_for_value` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_سيجن_مدّد_نارو_صحيح` | `PyMemoryEditor.util.convert.sign_extend_narrow_int` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_قيم_إلى_بايتات` | `PyMemoryEditor.util.convert.values_to_bytes` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_قيمة_إلى_بايتات` | `PyMemoryEditor.util.convert.value_to_bytes` | دالة |
+| `بي_ميموري_يديتور_وتيل_كونفيرت_كونفيرت_فروم_بيت_اري` | `PyMemoryEditor.util.convert.convert_from_byte_array` | دالة |
+| `بي_ميموري_يديتور_ينومس_سكان_أنواع_ينوم` | `PyMemoryEditor.enums.ScanTypesEnum` | دالة |
+| `بي_ميموري_يديتور_TYPE_تشيكينج` | `PyMemoryEditor.TYPE_CHECKING` | ثابت |
+| `بي_ميموري_يديتور_اب_ابليكاتيون_STYLE_SHEET` | `PyMemoryEditor.app.application.STYLE_SHEET` | ثابت |
+| `بي_ميموري_يديتور_اب_ابليكاتيون_افتراضي_THEME_ID` | `PyMemoryEditor.app.application.DEFAULT_THEME_ID` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_TYPE_تشيكينج` | `PyMemoryEditor.process.pointer_scan.TYPE_CHECKING` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_بوينتير_سكان_ادريس_SPACE_END` | `PyMemoryEditor.process.pointer_scan.ADDRESS_SPACE_END` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_VM_PROT_READ` | `PyMemoryEditor.process.region.VM_PROT_READ` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_VM_PROT_WRITE` | `PyMemoryEditor.process.region.VM_PROT_WRITE` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_VM_PROT_يكسيكوت` | `PyMemoryEditor.process.region.VM_PROT_EXECUTE` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_ريجيون_ادريس_SPACE_END` | `PyMemoryEditor.process.region.ADDRESS_SPACE_END` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_ريموت_بوينتير_TYPE_تشيكينج` | `PyMemoryEditor.process.remote_pointer.TYPE_CHECKING` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_مجرد_TYPE_تشيكينج` | `PyMemoryEditor.process.abstract.TYPE_CHECKING` | ثابت |
+| `بي_ميموري_يديتور_بروسيس_مجرد_ادريس_SPACE_END` | `PyMemoryEditor.process.abstract.ADDRESS_SPACE_END` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_NO_اكسيس` | `PyMemoryEditor.macos.types.KERN_NO_ACCESS` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_بروتيكتيون_فيلور` | `PyMemoryEditor.macos.types.KERN_PROTECTION_FAILURE` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_سوكسيس` | `PyMemoryEditor.macos.types.KERN_SUCCESS` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_فيلور` | `PyMemoryEditor.macos.types.KERN_FAILURE` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_ميموري_ERROR` | `PyMemoryEditor.macos.types.KERN_MEMORY_ERROR` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_ميموري_فيلور` | `PyMemoryEditor.macos.types.KERN_MEMORY_FAILURE` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_ينفاليد_ادريس` | `PyMemoryEditor.macos.types.KERN_INVALID_ADDRESS` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_KERN_ينفاليد_ارجومينت` | `PyMemoryEditor.macos.types.KERN_INVALID_ARGUMENT` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_MACH_SEND_ينفاليد_DEST` | `PyMemoryEditor.macos.types.MACH_SEND_INVALID_DEST` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_TASK_DYLD_INFO` | `PyMemoryEditor.macos.types.TASK_DYLD_INFO` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_TASK_DYLD_INFO_COUNT` | `PyMemoryEditor.macos.types.TASK_DYLD_INFO_COUNT` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_FLAGS_انيوهير` | `PyMemoryEditor.macos.types.VM_FLAGS_ANYWHERE` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_PROT_COPY` | `PyMemoryEditor.macos.types.VM_PROT_COPY` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_PROT_NONE` | `PyMemoryEditor.macos.types.VM_PROT_NONE` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_PROT_READ` | `PyMemoryEditor.macos.types.VM_PROT_READ` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_PROT_WRITE` | `PyMemoryEditor.macos.types.VM_PROT_WRITE` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_PROT_يكسيكوت` | `PyMemoryEditor.macos.types.VM_PROT_EXECUTE` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_ريجيون_BASIC_INFO_64` | `PyMemoryEditor.macos.types.VM_REGION_BASIC_INFO_64` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_ريجيون_BASIC_INFO_COUNT_64` | `PyMemoryEditor.macos.types.VM_REGION_BASIC_INFO_COUNT_64` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_ريجيون_يكستينديد_INFO` | `PyMemoryEditor.macos.types.VM_REGION_EXTENDED_INFO` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_ريجيون_يكستينديد_INFO_COUNT` | `PyMemoryEditor.macos.types.VM_REGION_EXTENDED_INFO_COUNT` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_VM_ميموري_شاريد_PMAP` | `PyMemoryEditor.macos.types.VM_MEMORY_SHARED_PMAP` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_ثريد_يدينتيفير_INFO` | `PyMemoryEditor.macos.types.THREAD_IDENTIFIER_INFO` | ثابت |
+| `بي_ميموري_يديتور_ماكوس_أنواع_ثريد_يدينتيفير_INFO_COUNT` | `PyMemoryEditor.macos.types.THREAD_IDENTIFIER_INFO_COUNT` | ثابت |
+| `بي_ميموري_يديتور_مكب_إعداد_افتراضي_MAX_SCAN_ثوانٍ` | `PyMemoryEditor.mcp.config.DEFAULT_MAX_SCAN_SECONDS` | ثابت |
+| `بي_ميموري_يديتور_مكب_إعداد_افتراضي_MAX_SCAN_ريسولتس` | `PyMemoryEditor.mcp.config.DEFAULT_MAX_SCAN_RESULTS` | ثابت |
+| `بي_ميموري_يديتور_مكب_إعداد_افتراضي_SCAN_BATCH_BYTES` | `PyMemoryEditor.mcp.config.DEFAULT_SCAN_BATCH_BYTES` | ثابت |
+| `بي_ميموري_يديتور_مكب_بروسينفو_MAX_انسيستور_DEPTH` | `PyMemoryEditor.mcp.procinfo.MAX_ANCESTOR_DEPTH` | ثابت |
+| `بي_ميموري_يديتور_مكب_بوليسي_COMM_MAX_طول` | `PyMemoryEditor.mcp.policy.COMM_MAX_LENGTH` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_OPEN_سيسيونس` | `PyMemoryEditor.mcp.toolset.MAX_OPEN_SESSIONS` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_PAGE_SIZE` | `PyMemoryEditor.mcp.toolset.MAX_PAGE_SIZE` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_PAGE_VALUE_CHARS` | `PyMemoryEditor.mcp.toolset.MAX_PAGE_VALUE_CHARS` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_SCANS_PER_سيسيون` | `PyMemoryEditor.mcp.toolset.MAX_SCANS_PER_SESSION` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_TEXT_BYTES` | `PyMemoryEditor.mcp.toolset.MAX_TEXT_BYTES` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_ادريس` | `PyMemoryEditor.mcp.toolset.MAX_ADDRESS` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_ديسكريبتيون_STEPS` | `PyMemoryEditor.mcp.toolset.MAX_DESCRIPTION_STEPS` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_عينة_VALUE_CHARS` | `PyMemoryEditor.mcp.toolset.MAX_SAMPLE_VALUE_CHARS` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_كابتيون_VALUE_CHARS` | `PyMemoryEditor.mcp.toolset.MAX_CAPTION_VALUE_CHARS` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_MAX_وفسيت_ماجنيتود` | `PyMemoryEditor.mcp.toolset.MAX_OFFSET_MAGNITUDE` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_ادريس_SPACE_END` | `PyMemoryEditor.mcp.toolset.ADDRESS_SPACE_END` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_عينة_SIZE` | `PyMemoryEditor.mcp.toolset.SAMPLE_SIZE` | ثابت |
+| `بي_ميموري_يديتور_مكب_تولسيت_مودول_بريفيو` | `PyMemoryEditor.mcp.toolset.MODULE_PREVIEW` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيرفير_TYPE_تشيكينج` | `PyMemoryEditor.mcp.server.TYPE_CHECKING` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيرفير_ينستروكتيونس` | `PyMemoryEditor.mcp.server.INSTRUCTIONS` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيسيون_CLOSE_WAIT_ثوانٍ` | `PyMemoryEditor.mcp.session.CLOSE_WAIT_SECONDS` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيسيون_MAX_OPEN_سيسيونس` | `PyMemoryEditor.mcp.session.MAX_OPEN_SESSIONS` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيسيون_MAX_SCANS_PER_سيسيون` | `PyMemoryEditor.mcp.session.MAX_SCANS_PER_SESSION` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيسيون_MIN_SPLIT_BYTES` | `PyMemoryEditor.mcp.session.MIN_SPLIT_BYTES` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيسيون_REAP_WAIT_ثوانٍ` | `PyMemoryEditor.mcp.session.REAP_WAIT_SECONDS` | ثابت |
+| `بي_ميموري_يديتور_مكب_سيسيون_SPLIT_اليجنمينت` | `PyMemoryEditor.mcp.session.SPLIT_ALIGNMENT` | ثابت |
+| `بي_ميموري_يديتور_مكب_ينستروكتيونس` | `PyMemoryEditor.mcp.INSTRUCTIONS` | ثابت |
+| `بي_ميموري_يديتور_وتيل_NUMPY_افيلابل` | `PyMemoryEditor.util.NUMPY_AVAILABLE` | ثابت |
+| `بي_ميموري_يديتور_وتيل_افتراضي_MAX_ريجيون_CHUNK` | `PyMemoryEditor.util.DEFAULT_MAX_REGION_CHUNK` | ثابت |
+| `بي_ميموري_يديتور_وتيل_سكان_افتراضي_MAX_ريجيون_CHUNK` | `PyMemoryEditor.util.scan.DEFAULT_MAX_REGION_CHUNK` | ثابت |
+| `بي_ميموري_يديتور_وتيل_سكان_نومبي_NUMPY_افيلابل` | `PyMemoryEditor.util.scan_numpy.NUMPY_AVAILABLE` | ثابت |
