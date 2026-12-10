@@ -3,7 +3,7 @@
  "package": "PyMemoryEditor",
  "version": "1.0.0",
  "title": "مكتبة pymemoryeditor للغة APL",
- "description": "مكتبة PyMemoryEditor للغة APL. كلمات عربية للغة APL تلف حزمة PyMemoryEditor.",
+ "description": "قراءة ذاكرة العمليات وتعديلها بأسماء عربية: المسح وسلاسل المؤشّرات.",
  "entry": "pymemoryeditor_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
